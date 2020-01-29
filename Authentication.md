@@ -1,8 +1,7 @@
 ## Authentication 
-
-* [/rest/register](test.ciadev.ninja/res/register) - **Register a new user API** <br/>
+* Register a new user API <br/>
+>POST [test.ciadev.ninja/rest/register/](http://test.ciadev.ninja/rest/register/)
 <pre>
-Method : _POST_<br/>
 Parameters: <br/>
 | KEY           | TYPE          | Values  |
 | ------------- |:-------------:| -----:|
@@ -16,18 +15,19 @@ Parameters: <br/>
 | phone_number  | string   |  |
 </pre>
 
-* [/rest/login](test.ciadev.ninja/res/register) - **Login API** <br/>
+* Login API <br/>
+>POST [test.ciadev.ninja/rest/login/](http://test.ciadev.ninja/rest/login/)
 <pre>
-Method : _POST_<br/>
 Parameters: <br/>
 | KEY           | TYPE          | Values  |
 | ------------- |:-------------:| -----:|
 | email         | string   |  |
 | password      | string   |  |
 </pre>
-* [/activate/uid/token/](test.ciadev.ninja/res/register) - **Activate new user API** <br/>
+
+* Activate new user API <br/>
+>GET [test.ciadev.ninja/uid/token/](http://test.ciadev.ninja/activate/uid/token/)
 <pre>
-Method : _GET_<br/>
 Parameters: <br/>
 | KEY           | TYPE          | Values  |
 | ------------- |:-------------:| -----:|
