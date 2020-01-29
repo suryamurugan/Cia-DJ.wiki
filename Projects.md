@@ -2,7 +2,7 @@
 
 ## Info
 
-Retrive list of events 
+Retrive list of Project
 
 ### Authentication
 * [[/oauth-request-token|oauth-request-token]] - Retrieve an OAuth request token
