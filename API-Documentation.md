@@ -4,4 +4,4 @@
 ### Authentication
 
 
-* [[/Rewards|oauth-request-token]] - Retrieve an OAuth request token
+* [[/Rewards|Rewards]] - Retrieve an OAuth request token
