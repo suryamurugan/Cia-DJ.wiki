@@ -5,9 +5,7 @@
 Retrive list of Project
 
 ### Authentication
-* [[/oauth-request-token|oauth-request-token]] - Retrieve an OAuth request token
-* [[/oauth-authorize|oauth-authorize]] - Authorize a request token
-* [[/oauth-access-token|oauth-access-token]] - Turn a request token into an access token
+* [[/Authentication|Authentication]] - 
 
 ### Get all Projects
 
